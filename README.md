@@ -1,6 +1,6 @@
 # Nate Builds AI
 
-**Human-led. AI-powered.**
+**Human-led. AI-powered.** · **[natebuildsai.com](https://natebuildsai.com)**
 
 I'm an independent AI engineer. I build systems that let AI agents do real engineering work under human authority:
 - runtimes with permission boundaries and cost guards;
