@@ -20,7 +20,7 @@ I'm preparing to bring that practice to practical AI integration and automation 
 
 ## How the work is run
 
-**TDC, The Director's Contract (1.0.0)**, is the governance method behind the infrastructure and runtime work here.
+**[TDC, The Director's Contract (1.0.0)](https://github.com/natebuildsai/tdc)**, is the governance method behind the infrastructure and runtime work here.
 - An owner directs.
 - A Director writes bounded contracts.
 - Senior agents design and review.
